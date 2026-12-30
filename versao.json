@@ -1,0 +1,11 @@
+{
+  "versionCode": 60,
+  "versionName": "1.0.0-trial",
+  "apkUrl": "https://github.com/diegolubavy55-cmd/dl-canais-teste-revenda-apk/releases/latest/download/app-teste-revenda.apk",
+  "trial": {
+    "dias": 7,
+    "mensagem": "Periodo de teste encerrado. Fale com a revenda: dlubavy@gmail.com"
+  },
+  "bloqueado": false,
+  "bloqueios": []
+}
