@@ -7,7 +7,7 @@
     "dias": 7,
     "mensagem": "Periodo de teste encerrado. Fale com a revenda: dlubavy@gmail.com"
   },
-  "bloqueado": false,
+  "bloqueado": true,
   "bloqueios": [],
   "validade": "",
   "bloqueadosId": [],
