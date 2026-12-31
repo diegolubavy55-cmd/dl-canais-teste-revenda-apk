@@ -1,6 +1,6 @@
 {
-  "versao": "v62",
-  "versionCode": 62,
+  "versao": "v63",
+  "versionCode": 63,
   "versionName": "1.0.0-trial",
   "apkUrl": "https://github.com/diegolubavy55-cmd/dl-canais-teste-revenda-apk/releases/latest/download/app-teste-revenda.apk",
   "trial": {
@@ -9,5 +9,6 @@
   },
   "bloqueado": false,
   "bloqueios": [],
-  "validade": "2027-01-07"
+  "validade": "",
+  "bloqueadosId": []
 }
